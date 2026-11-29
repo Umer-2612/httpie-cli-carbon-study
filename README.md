@@ -1,8 +1,10 @@
 # HTTPie CLI — CI/CD Carbon Emissions Study
 
-> **Research fork** of [httpie/cli](https://github.com/httpie/cli) used in the IEEE conference paper:  
-> *"Towards Greener Pipelines: Measuring and Optimising Carbon Emissions in CI/CD Workflows"*  
-> *(link to paper — placeholder)*
+This is the research fork of [httpie/cli](https://github.com/httpie/cli) used for my MSc DevOps dissertation, [Greening the Pipeline](https://github.com/Umer-2612/msc-devops-dissertation) (ATU Donegal). HTTPie is the dissertation's anchor project, and this repo is where its four CI/CD configurations and the Eco-CI instrumentation were first built and piloted.
+
+The final n = 30 data collection, the analysis, results and the full write-up live in [msc-devops-dissertation](https://github.com/Umer-2612/msc-devops-dissertation). Its workflows check out `httpie/cli@3.2.4` directly and extend the same design to four more projects. Use that repo for the results; this one is kept as the pilot.
+
+A paper draft based on the pilot is in [`paper.md`](paper.md): *Towards Greener Pipelines: Measuring and Optimising Carbon Emissions in CI/CD Workflows*.
 
 ---
 
